@@ -1,0 +1,51 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model CollegeSettings {
+  id                   Int      @id @default(1)
+  universityName       String   @default("JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY HYDERABAD")
+  collegeName          String   @default("UNIVERSITY COLLEGE OF ENGINEERING WANAPARTHY")
+  collegeShortName     String   @default("JNTUH University College of Engineering Wanaparthy")
+  address              String   @default("Narsingaipalli, Gopalpet Road, Wanaparthy Dist. Telangana State-509103")
+  website              String   @default("www.jntuh.ac.in")
+  email                String   @default("principal-jntuhucew@jntuh.ac.in")
+  mobile               String   @default("8712118828")
+  principalName        String   @default("Dr. N. V. S. RAJU")
+  principalDesignation String   @default("Professor of Mechanical Engg.,")
+  principalTitle       String   @default("PRINCIPAL")
+  stampLine1           String   @default("JNTUH UNIVERSITY COLLEGE OF ENGINEERING")
+  stampLine2           String   @default("WANAPARTHY - 509 103")
+  refPrefix            String   @default("UCEW/BON")
+  nextSerial           Int      @default(1)
+  showRefNo            Boolean  @default(true)
+  showStampPlaceholder Boolean  @default(false)
+  logoDataUrl          String?
+  sealDataUrl          String?
+  signatureDataUrl     String?
+  updatedAt            DateTime @updatedAt
+}
+
+model Certificate {
+  id            String   @id @default(cuid())
+  certificateNo String   @unique
+  studentName   String
+  gender        String   @default("Male")
+  parentTitle   String   @default("Sri")
+  parentName    String
+  hallTicketNo  String
+  course        String   @default("B.Tech")
+  yearOfStudy   String   @default("I Year")
+  branch        String
+  academicYear  String   @default("2025-26")
+  purpose       String   @default("SCHOLARSHIP")
+  customRemarks String?
+  issueDate     String
+  batchName     String?
+  createdAt     DateTime @default(now())
+}
