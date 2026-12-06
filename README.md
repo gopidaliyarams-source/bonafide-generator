@@ -1,6 +1,11 @@
 # BonafideDesk — Automatic College Bonafide Certificate Generator
 
-Official college office portal and Android app for generating, previewing, printing, and archiving Bonafide Certificates.
+Official college office portal and offline Android app for generating, previewing, printing, and archiving Bonafide Certificates.
+
+## Live Web App & Android APK
+
+- **Live Web App (GitHub Pages)**: [https://gopidaliyarams-source.github.io/bonafide-generator/](https://gopidaliyarams-source.github.io/bonafide-generator/)
+- **Download Android APK**: [BonafideDesk.apk (Latest Release)](https://github.com/gopidaliyarams-source/bonafide-generator/releases/latest/download/BonafideDesk.apk) · [All Releases](https://github.com/gopidaliyarams-source/bonafide-generator/releases)
 
 ## Features
 
